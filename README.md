@@ -29,6 +29,7 @@
 <img width="1790" height="590" alt="CR и ARPU" src="https://github.com/user-attachments/assets/8e900971-2e37-495d-9bc8-fbd1faf55463" />
 <img width="1532" height="1390" alt="ROI месячных когорт по каналам привлечения" src="https://github.com/user-attachments/assets/3a75de9c-9bdd-4aa4-9f29-6d3cb2b29771" />
 
+*ROI месячных когорт по каналам: TikTok — единственный канал, не окупившийся ни в одной когорте за весь год, при этом bименно туда во II полугодии ушёл основной бюджет.*
 
 ## Структура репозитория
 
