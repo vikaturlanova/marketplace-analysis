@@ -22,17 +22,26 @@
 - RFM-сегментация: 40,9% покупателей с 3+ заказами формируют 71,4% выручки; группа 233 (остывающее лояльное ядро) — 30,6% выручки.
 - Топ-7 категорий дают 54,1% выручки при 23% заказов — выручку формируют редкие дорогие покупки.
 
+## Визуализации
+
+<img width="1331" height="422" alt="Дерево метрик маркетплейса" src="https://github.com/user-attachments/assets/6bb85faa-d5fa-420e-be6b-f770be581640" />
+<img width="1584" height="590" alt="Выручка и AOV" src="https://github.com/user-attachments/assets/4d61f090-5b66-4670-ab57-21862eb4f36b" />
+<img width="1790" height="590" alt="CR и ARPU" src="https://github.com/user-attachments/assets/8e900971-2e37-495d-9bc8-fbd1faf55463" />
+<img width="1532" height="1390" alt="ROI месячных когорт по каналам привлечения" src="https://github.com/user-attachments/assets/3a75de9c-9bdd-4aa4-9f29-6d3cb2b29771" />
+
+
 ## Структура репозитория
 
 ```
 marketplace-analysis/
-├── README.md
+├── img/                         # ключевые графики проекта
+├── sql/                         # SQL-запросы выгрузки данных
+│   ├── users.sql
+│   ├── events.sql
+│   └── orders.sql
 ├── marketplace-analysis.ipynb   # основной ноутбук проекта
-├── requirements.txt
-└── sql/                         # SQL-запросы выгрузки данных
-    ├── users.sql
-    ├── events.sql
-    └── orders.sql
+├── README.md
+└── requirements.txt
 ```
 
 ## Как воспроизвести
@@ -40,3 +49,5 @@ marketplace-analysis/
 1. Склонируйте репозиторий или скачайте файлы.
 2. Установите зависимости: `pip install -r requirements.txt`
 3. Запустите ноутбук: `jupyter notebook` — все данные подгружаются автоматически.
+
+Полный анализ с выводами и статистическими тестами — в ноутбуке
