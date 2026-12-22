@@ -27,7 +27,7 @@
 ```
 marketplace-analysis/
 ├── README.md
-├── marketplace_analysis.ipynb   # основной ноутбук проекта
+├── marketplace-analysis.ipynb   # основной ноутбук проекта
 ├── requirements.txt
 └── sql/                         # SQL-запросы выгрузки данных
     ├── users.sql
